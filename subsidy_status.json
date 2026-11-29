@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-11-29T08:40:40.462Z",
+  "updatedAt": "2026-11-29T10:40:40.373Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -641,9 +641,9 @@
       "announced": 4234,
       "received": 4258,
       "selected": 4257,
-      "released": 4196,
+      "released": 4197,
       "selectionRemaining": 0,
-      "releaseRemaining": 38,
+      "releaseRemaining": 37,
       "notices": [
         {
           "kind": "본공고",
