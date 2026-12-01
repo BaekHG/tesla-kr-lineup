@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-12-01T08:40:40.272Z",
+  "updatedAt": "2026-12-01T10:40:40.385Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -334,7 +334,7 @@
     {
       "region": "광명시",
       "short": "경기",
-      "closed": false,
+      "closed": true,
       "deadline": "2026.12.01 09:20",
       "announced": 1050,
       "received": 879,
@@ -641,9 +641,9 @@
       "announced": 4242,
       "received": 4247,
       "selected": 4247,
-      "released": 4219,
+      "released": 4220,
       "selectionRemaining": 0,
-      "releaseRemaining": 23,
+      "releaseRemaining": 22,
       "notices": [
         {
           "kind": "본공고",
@@ -3932,7 +3932,7 @@
       "deadline": "2026.12.18 18:00",
       "announced": 30000,
       "received": 71156,
-      "selected": 62992,
+      "selected": 62993,
       "released": 57331,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
