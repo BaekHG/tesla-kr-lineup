@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-12-01T10:40:40.385Z",
+  "updatedAt": "2026-12-02T00:40:40.424Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -11,10 +11,10 @@
       "closed": true,
       "deadline": "2026.11.11 13:45",
       "announced": 19648,
-      "received": 19504,
-      "selected": 19491,
+      "received": 19497,
+      "selected": 19483,
       "released": 19390,
-      "selectionRemaining": 157,
+      "selectionRemaining": 165,
       "releaseRemaining": 258,
       "notices": [
         {
@@ -69,7 +69,7 @@
       "announced": 5187,
       "received": 5557,
       "selected": 5557,
-      "released": 5471,
+      "released": 5472,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
@@ -641,9 +641,9 @@
       "announced": 4242,
       "received": 4247,
       "selected": 4247,
-      "released": 4220,
+      "released": 4225,
       "selectionRemaining": 0,
-      "releaseRemaining": 22,
+      "releaseRemaining": 17,
       "notices": [
         {
           "kind": "본공고",
@@ -2710,8 +2710,8 @@
     {
       "region": "영암군",
       "short": "전남",
-      "closed": true,
-      "deadline": "2026.09.14 10:06",
+      "closed": false,
+      "deadline": "2026.12.09 18:00",
       "announced": 90,
       "received": 164,
       "selected": 97,
@@ -2726,6 +2726,10 @@
         {
           "kind": "추경1차",
           "period": "2026.09.14 10:00 ~ 2026.11.30 18:00"
+        },
+        {
+          "kind": "추경2차",
+          "period": "2026.12.07 10:00 ~ 2026.12.09 18:00"
         }
       ]
     },
@@ -3415,7 +3419,7 @@
       "closed": true,
       "deadline": "2026.11.17 18:00",
       "announced": 144,
-      "received": 212,
+      "received": 211,
       "selected": 142,
       "released": 136,
       "selectionRemaining": 2,
@@ -3442,10 +3446,10 @@
       "deadline": "2026.10.29 09:40",
       "announced": 4300,
       "received": 4284,
-      "selected": 4283,
-      "released": 4234,
-      "selectionRemaining": 17,
-      "releaseRemaining": 66,
+      "selected": 4282,
+      "released": 4233,
+      "selectionRemaining": 18,
+      "releaseRemaining": 67,
       "notices": [
         {
           "kind": "본공고",
@@ -3521,7 +3525,7 @@
       "announced": 375,
       "received": 418,
       "selected": 385,
-      "released": 377,
+      "released": 378,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
@@ -3633,9 +3637,9 @@
       "announced": 1576,
       "received": 1696,
       "selected": 1675,
-      "released": 1560,
+      "released": 1564,
       "selectionRemaining": 0,
-      "releaseRemaining": 16,
+      "releaseRemaining": 12,
       "notices": [
         {
           "kind": "본공고",
@@ -3885,9 +3889,9 @@
       "announced": 133,
       "received": 207,
       "selected": 136,
-      "released": 128,
+      "released": 129,
       "selectionRemaining": 0,
-      "releaseRemaining": 5,
+      "releaseRemaining": 4,
       "notices": [
         {
           "kind": "본공고",
@@ -3931,9 +3935,9 @@
       "closed": false,
       "deadline": "2026.12.18 18:00",
       "announced": 30000,
-      "received": 71156,
-      "selected": 62993,
-      "released": 57331,
+      "received": 71154,
+      "selected": 62990,
+      "released": 57532,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
