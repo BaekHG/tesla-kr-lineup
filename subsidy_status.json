@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-12-02T18:40:40.551Z",
+  "updatedAt": "2026-12-03T00:40:40.851Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -12,10 +12,10 @@
       "deadline": "2026.11.11 13:45",
       "announced": 19648,
       "received": 19492,
-      "selected": 19484,
-      "released": 19398,
-      "selectionRemaining": 164,
-      "releaseRemaining": 250,
+      "selected": 19483,
+      "released": 19400,
+      "selectionRemaining": 165,
+      "releaseRemaining": 248,
       "notices": [
         {
           "kind": "본공고",
@@ -69,7 +69,7 @@
       "announced": 5187,
       "received": 5556,
       "selected": 5556,
-      "released": 5472,
+      "released": 5473,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
@@ -856,9 +856,9 @@
       "deadline": "2026.10.30 18:00",
       "announced": 473,
       "received": 457,
-      "selected": 457,
+      "selected": 456,
       "released": 456,
-      "selectionRemaining": 16,
+      "selectionRemaining": 17,
       "releaseRemaining": 17,
       "notices": [
         {
@@ -1077,10 +1077,10 @@
       "closed": true,
       "deadline": "2026.08.18 11:01",
       "announced": 264,
-      "received": 186,
-      "selected": 186,
+      "received": 185,
+      "selected": 185,
       "released": 171,
-      "selectionRemaining": 78,
+      "selectionRemaining": 79,
       "releaseRemaining": 93,
       "notices": [
         {
@@ -1752,10 +1752,10 @@
       "deadline": "2026.10.08 18:00",
       "announced": 580,
       "received": 580,
-      "selected": 579,
-      "released": 579,
-      "selectionRemaining": 1,
-      "releaseRemaining": 1,
+      "selected": 580,
+      "released": 580,
+      "selectionRemaining": 0,
+      "releaseRemaining": 0,
       "notices": [
         {
           "kind": "본공고",
@@ -2713,7 +2713,7 @@
       "closed": false,
       "deadline": "2026.12.09 18:00",
       "announced": 120,
-      "received": 157,
+      "received": 156,
       "selected": 96,
       "released": 94,
       "selectionRemaining": 24,
@@ -2741,9 +2741,9 @@
       "announced": 340,
       "received": 387,
       "selected": 385,
-      "released": 236,
+      "released": 237,
       "selectionRemaining": 0,
-      "releaseRemaining": 104,
+      "releaseRemaining": 103,
       "notices": [
         {
           "kind": "본공고",
@@ -2989,7 +2989,7 @@
       "announced": 1020,
       "received": 1086,
       "selected": 1053,
-      "released": 1022,
+      "released": 1026,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
@@ -3635,11 +3635,11 @@
       "closed": true,
       "deadline": "2026.11.27 15:00",
       "announced": 1576,
-      "received": 1695,
-      "selected": 1674,
-      "released": 1575,
+      "received": 1694,
+      "selected": 1673,
+      "released": 1579,
       "selectionRemaining": 0,
-      "releaseRemaining": 1,
+      "releaseRemaining": 0,
       "notices": [
         {
           "kind": "본공고",
@@ -3735,10 +3735,10 @@
       "closed": true,
       "deadline": "2026.11.16 18:00",
       "announced": 214,
-      "received": 149,
-      "selected": 149,
+      "received": 148,
+      "selected": 148,
       "released": 147,
-      "selectionRemaining": 65,
+      "selectionRemaining": 66,
       "releaseRemaining": 67,
       "notices": [
         {
@@ -3889,9 +3889,9 @@
       "announced": 133,
       "received": 207,
       "selected": 136,
-      "released": 130,
+      "released": 131,
       "selectionRemaining": 0,
-      "releaseRemaining": 3,
+      "releaseRemaining": 2,
       "notices": [
         {
           "kind": "본공고",
@@ -3935,9 +3935,9 @@
       "closed": false,
       "deadline": "2026.12.18 18:00",
       "announced": 30000,
-      "received": 71131,
-      "selected": 62986,
-      "released": 57585,
+      "received": 71129,
+      "selected": 62989,
+      "released": 57633,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
