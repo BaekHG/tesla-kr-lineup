@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-12-04T12:40:39.710Z",
+  "updatedAt": "2026-12-04T16:40:39.655Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -3932,7 +3932,7 @@
     {
       "region": "한국환경공단",
       "short": "공단",
-      "closed": false,
+      "closed": true,
       "deadline": "2026.12.04 16:10",
       "announced": 30000,
       "received": 71155,
