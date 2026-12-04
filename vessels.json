@@ -1,16 +1,29 @@
 {
   "schemaVersion": 2,
   "stats": {
-    "sampleVessels": 9,
+    "sampleVessels": 10,
     "daysToFirstRelease": 2.5,
     "daysToHalfRelease": 5,
     "daysToFullRelease": 7.6,
     "arrivalGapDays": 6,
-    "nextArrivalEstimate": "2026-12-09"
+    "nextArrivalEstimate": "2026-12-12"
   },
   "source": "UNI-PASS 화물통관진행정보",
-  "updatedAt": "2026-12-04T01:25:24.312Z",
+  "updatedAt": "2026-12-04T06:25:25.665Z",
   "vessels": [
+    {
+      "mrn": "26GLVSP425I",
+      "ship": "GLOVIS LEGEND",
+      "loadPort": "Shanghai",
+      "port": "평택항",
+      "arrivalDate": "2026-12-06",
+      "totalCars": 3139,
+      "cleared": 0,
+      "released": 0,
+      "models": [],
+      "lastEventAt": "20261204150247",
+      "releaseTimeline": null
+    },
     {
       "mrn": "26GLVSP416I",
       "ship": "GLOVIS SIGMA",
