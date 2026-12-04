@@ -9,7 +9,7 @@
     "nextArrivalEstimate": "2026-12-12"
   },
   "source": "UNI-PASS 화물통관진행정보",
-  "updatedAt": "2026-12-04T06:25:25.665Z",
+  "updatedAt": "2026-12-04T07:25:24.157Z",
   "vessels": [
     {
       "mrn": "26GLVSP425I",
@@ -31,8 +31,8 @@
       "port": "평택항",
       "arrivalDate": "2026-12-03",
       "totalCars": 3144,
-      "cleared": 0,
-      "released": 0,
+      "cleared": 802,
+      "released": 10,
       "models": [
         {
           "model": "모델 Y RWD",
@@ -47,8 +47,13 @@
           "count": 2
         }
       ],
-      "lastEventAt": "20261204095438",
-      "releaseTimeline": null
+      "lastEventAt": "20261204161741",
+      "releaseTimeline": {
+        "first": "2026-12-04T16:16:19+09:00",
+        "half": null,
+        "p90": null,
+        "full": null
+      }
     },
     {
       "mrn": "26GLVSP397I",
