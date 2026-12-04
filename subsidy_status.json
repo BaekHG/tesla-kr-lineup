@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-12-03T23:37:12.396Z",
+  "updatedAt": "2026-12-04T00:40:40.824Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -11,11 +11,11 @@
       "closed": true,
       "deadline": "2026.11.11 14:00",
       "announced": 19648,
-      "received": 19471,
-      "selected": 19464,
-      "released": 19415,
-      "selectionRemaining": 184,
-      "releaseRemaining": 233,
+      "received": 19463,
+      "selected": 19461,
+      "released": 19417,
+      "selectionRemaining": 187,
+      "releaseRemaining": 231,
       "notices": [
         {
           "kind": "본공고",
@@ -69,7 +69,7 @@
       "announced": 5187,
       "received": 5556,
       "selected": 5556,
-      "released": 5473,
+      "released": 5474,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
@@ -2051,8 +2051,8 @@
       "closed": true,
       "deadline": "2026.11.23 18:00",
       "announced": 774,
-      "received": 1157,
-      "selected": 1157,
+      "received": 1057,
+      "selected": 1057,
       "released": 785,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
@@ -3107,9 +3107,9 @@
       "announced": 302,
       "received": 334,
       "selected": 288,
-      "released": 231,
+      "released": 233,
       "selectionRemaining": 14,
-      "releaseRemaining": 71,
+      "releaseRemaining": 69,
       "notices": [
         {
           "kind": "본공고",
@@ -3637,7 +3637,7 @@
       "announced": 1576,
       "received": 1693,
       "selected": 1673,
-      "released": 1586,
+      "released": 1588,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
@@ -3935,9 +3935,9 @@
       "closed": false,
       "deadline": "2026.12.18 18:00",
       "announced": 30000,
-      "received": 71114,
-      "selected": 62989,
-      "released": 57764,
+      "received": 71112,
+      "selected": 62987,
+      "released": 57820,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
