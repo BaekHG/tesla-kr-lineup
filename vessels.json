@@ -9,7 +9,7 @@
     "nextArrivalEstimate": "2026-12-12"
   },
   "source": "UNI-PASS 화물통관진행정보",
-  "updatedAt": "2026-12-05T11:25:24.032Z",
+  "updatedAt": "2026-12-05T23:25:24.034Z",
   "vessels": [
     {
       "mrn": "26GLVSP425I",
@@ -21,7 +21,7 @@
       "cleared": 0,
       "released": 0,
       "models": [],
-      "lastEventAt": "20261204150247",
+      "lastEventAt": "20261206080017",
       "releaseTimeline": null
     },
     {
