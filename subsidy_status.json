@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-12-07T10:40:39.422Z",
+  "updatedAt": "2026-12-07T18:40:39.301Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -2710,7 +2710,7 @@
     {
       "region": "영암군",
       "short": "전남",
-      "closed": false,
+      "closed": true,
       "deadline": "2026.12.07 18:00",
       "announced": 120,
       "received": 225,
