@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-12-08T04:40:39.643Z",
+  "updatedAt": "2026-12-08T06:40:39.291Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -13,9 +13,9 @@
       "announced": 19648,
       "received": 19440,
       "selected": 19440,
-      "released": 19429,
+      "released": 19430,
       "selectionRemaining": 208,
-      "releaseRemaining": 219,
+      "releaseRemaining": 218,
       "notices": [
         {
           "kind": "본공고",
@@ -64,8 +64,8 @@
     {
       "region": "대구광역시",
       "short": "대구",
-      "closed": true,
-      "deadline": "2026.10.08 17:00",
+      "closed": false,
+      "deadline": "2026.12.11 17:00",
       "announced": 5187,
       "received": 5549,
       "selected": 5549,
@@ -87,7 +87,7 @@
         },
         {
           "kind": "추경3차",
-          "period": "2026.10.01 09:00 ~ 2026.12.04 17:00"
+          "period": "2026.10.01 09:00 ~ 2026.12.11 17:00"
         }
       ]
     },
@@ -641,7 +641,7 @@
       "announced": 4242,
       "received": 4246,
       "selected": 4246,
-      "released": 4242,
+      "released": 4243,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
@@ -825,11 +825,11 @@
       "closed": true,
       "deadline": "2026.11.03 18:00",
       "announced": 1445,
-      "received": 1212,
-      "selected": 1088,
-      "released": 1045,
-      "selectionRemaining": 357,
-      "releaseRemaining": 400,
+      "received": 1211,
+      "selected": 1089,
+      "released": 1044,
+      "selectionRemaining": 356,
+      "releaseRemaining": 401,
       "notices": [
         {
           "kind": "본공고",
@@ -1433,7 +1433,7 @@
       "closed": false,
       "deadline": "2026.12.31 18:00",
       "announced": 751,
-      "received": 870,
+      "received": 869,
       "selected": 751,
       "released": 751,
       "selectionRemaining": 0,
@@ -1656,7 +1656,7 @@
       "deadline": "2026.06.23 10:08",
       "announced": 1056,
       "received": 1379,
-      "selected": 1317,
+      "selected": 1318,
       "released": 1312,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
@@ -1725,7 +1725,7 @@
       "closed": true,
       "deadline": "2026.10.02 18:00",
       "announced": 1154,
-      "received": 1593,
+      "received": 1592,
       "selected": 1284,
       "released": 1282,
       "selectionRemaining": 0,
@@ -2476,12 +2476,12 @@
       "short": "전남",
       "closed": true,
       "deadline": "2026.10.27 09:45",
-      "announced": 550,
-      "received": 618,
+      "announced": 536,
+      "received": 617,
       "selected": 537,
       "released": 536,
-      "selectionRemaining": 13,
-      "releaseRemaining": 14,
+      "selectionRemaining": 0,
+      "releaseRemaining": 0,
       "notices": [
         {
           "kind": "본공고",
@@ -2713,7 +2713,7 @@
       "closed": true,
       "deadline": "2026.12.07 18:00",
       "announced": 120,
-      "received": 224,
+      "received": 223,
       "selected": 94,
       "released": 94,
       "selectionRemaining": 26,
@@ -3524,7 +3524,7 @@
       "deadline": "2026.11.17 10:00",
       "announced": 375,
       "received": 416,
-      "selected": 384,
+      "selected": 385,
       "released": 382,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
@@ -3636,7 +3636,7 @@
       "deadline": "2026.11.27 15:00",
       "announced": 1576,
       "received": 1690,
-      "selected": 1670,
+      "selected": 1669,
       "released": 1633,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
@@ -3935,9 +3935,9 @@
       "closed": true,
       "deadline": "2026.12.04 16:10",
       "announced": 30000,
-      "received": 71042,
-      "selected": 62976,
-      "released": 59138,
+      "received": 71036,
+      "selected": 63030,
+      "released": 59368,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
