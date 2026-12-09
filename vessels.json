@@ -9,7 +9,7 @@
     "nextArrivalEstimate": "2026-12-12"
   },
   "source": "UNI-PASS 화물통관진행정보",
-  "updatedAt": "2026-12-09T00:25:21.415Z",
+  "updatedAt": "2026-12-09T01:25:20.944Z",
   "vessels": [
     {
       "mrn": "26GLVSP425I",
@@ -19,14 +19,14 @@
       "arrivalDate": "2026-12-06",
       "totalCars": 3139,
       "cleared": 739,
-      "released": 58,
+      "released": 78,
       "models": [
         {
           "model": "모델 Y RWD",
           "count": 3139
         }
       ],
-      "lastEventAt": "20261209091658",
+      "lastEventAt": "20261209101711",
       "releaseTimeline": {
         "first": "2026-12-09T08:16:19+09:00",
         "half": null,
