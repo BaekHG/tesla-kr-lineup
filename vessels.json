@@ -9,7 +9,7 @@
     "nextArrivalEstimate": "2026-12-12"
   },
   "source": "UNI-PASS 화물통관진행정보",
-  "updatedAt": "2026-12-09T09:25:23.733Z",
+  "updatedAt": "2026-12-09T10:25:24.266Z",
   "vessels": [
     {
       "mrn": "26GLVSP425I",
@@ -18,7 +18,7 @@
       "port": "평택항",
       "arrivalDate": "2026-12-06",
       "totalCars": 3139,
-      "cleared": 739,
+      "cleared": 3139,
       "released": 475,
       "models": [
         {
@@ -26,7 +26,7 @@
           "count": 3139
         }
       ],
-      "lastEventAt": "20261209173712",
+      "lastEventAt": "20261209191744",
       "releaseTimeline": {
         "first": "2026-12-09T08:16:19+09:00",
         "half": null,
