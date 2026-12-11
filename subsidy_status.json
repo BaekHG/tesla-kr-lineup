@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-12-11T02:40:38.929Z",
+  "updatedAt": "2026-12-11T04:40:38.778Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -478,9 +478,9 @@
       "deadline": "2026.11.09 11:00",
       "announced": 840,
       "received": 728,
-      "selected": 728,
+      "selected": 727,
       "released": 724,
-      "selectionRemaining": 112,
+      "selectionRemaining": 113,
       "releaseRemaining": 116,
       "notices": [
         {
@@ -827,9 +827,9 @@
       "announced": 1445,
       "received": 1208,
       "selected": 1088,
-      "released": 1053,
+      "released": 1054,
       "selectionRemaining": 357,
-      "releaseRemaining": 392,
+      "releaseRemaining": 391,
       "notices": [
         {
           "kind": "본공고",
@@ -3401,7 +3401,7 @@
       "closed": true,
       "deadline": "2026.11.16 14:02",
       "announced": 244,
-      "received": 285,
+      "received": 284,
       "selected": 254,
       "released": 252,
       "selectionRemaining": 0,
@@ -3735,7 +3735,7 @@
       "closed": true,
       "deadline": "2026.11.16 18:00",
       "announced": 214,
-      "received": 148,
+      "received": 149,
       "selected": 148,
       "released": 148,
       "selectionRemaining": 66,
@@ -3913,7 +3913,7 @@
       "closed": true,
       "deadline": "2026.08.12 18:00",
       "announced": 4200,
-      "received": 4916,
+      "received": 4843,
       "selected": 4805,
       "released": 4805,
       "selectionRemaining": 0,
@@ -3935,9 +3935,9 @@
       "closed": true,
       "deadline": "2026.12.04 16:10",
       "announced": 30000,
-      "received": 70806,
-      "selected": 63274,
-      "released": 60034,
+      "received": 70801,
+      "selected": 63272,
+      "released": 60042,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
