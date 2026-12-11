@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-12-10T14:40:39.702Z",
+  "updatedAt": "2026-12-11T00:40:39.474Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -13,9 +13,9 @@
       "announced": 19648,
       "received": 19439,
       "selected": 19439,
-      "released": 19435,
+      "released": 19436,
       "selectionRemaining": 209,
-      "releaseRemaining": 213,
+      "releaseRemaining": 212,
       "notices": [
         {
           "kind": "본공고",
@@ -827,9 +827,9 @@
       "announced": 1445,
       "received": 1208,
       "selected": 1088,
-      "released": 1048,
+      "released": 1050,
       "selectionRemaining": 357,
-      "releaseRemaining": 397,
+      "releaseRemaining": 395,
       "notices": [
         {
           "kind": "본공고",
@@ -2841,9 +2841,9 @@
       "announced": 96,
       "received": 126,
       "selected": 112,
-      "released": 93,
+      "released": 94,
       "selectionRemaining": 0,
-      "releaseRemaining": 3,
+      "releaseRemaining": 2,
       "notices": [
         {
           "kind": "본공고",
@@ -2989,7 +2989,7 @@
       "announced": 1020,
       "received": 1074,
       "selected": 1042,
-      "released": 1034,
+      "released": 1035,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
@@ -3107,9 +3107,9 @@
       "announced": 302,
       "received": 330,
       "selected": 287,
-      "released": 285,
+      "released": 286,
       "selectionRemaining": 15,
-      "releaseRemaining": 17,
+      "releaseRemaining": 16,
       "notices": [
         {
           "kind": "본공고",
@@ -3555,9 +3555,9 @@
       "announced": 2495,
       "received": 2466,
       "selected": 2466,
-      "released": 2442,
+      "released": 2443,
       "selectionRemaining": 29,
-      "releaseRemaining": 53,
+      "releaseRemaining": 52,
       "notices": [
         {
           "kind": "본공고",
@@ -3935,9 +3935,9 @@
       "closed": true,
       "deadline": "2026.12.04 16:10",
       "announced": 30000,
-      "received": 70818,
-      "selected": 63282,
-      "released": 59909,
+      "received": 70814,
+      "selected": 63278,
+      "released": 59927,
       "selectionRemaining": 0,
       "releaseRemaining": 0,
       "notices": [
