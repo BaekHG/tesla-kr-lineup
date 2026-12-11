@@ -3,7 +3,7 @@
   "source": "https://ev.or.kr/nportal/buySupprt/initSubsidyPaymentCheckAction.do",
   "year": 2026,
   "carType": "전기승용",
-  "updatedAt": "2026-12-11T18:40:40.941Z",
+  "updatedAt": "2026-12-11T22:02:54.166Z",
   "regions": [
     {
       "region": "서울특별시",
@@ -3142,7 +3142,7 @@
     {
       "region": "의성군",
       "short": "경북",
-      "closed": false,
+      "closed": true,
       "deadline": "2026.12.11 23:59",
       "announced": 205,
       "received": 233,
