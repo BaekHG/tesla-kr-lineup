@@ -11,7 +11,9 @@
  *     (금액은 앱이 요금표로 추정).
  *   - 주행거리·배터리(100% 환산 주행가능거리)·소프트웨어 버전.
  *
- * env: TESLA_CLIENT_ID, SUPABASE_URL, SUPABASE_SECRET_KEY (선택: TESLA_AUDIENCE)
+ *   - 인도 전: 주문(/api/1/users/orders)에 VIN 이 처음 뜨면 텔레그램으로 한 번 알린다.
+ *
+ * env: TESLA_CLIENT_ID, SUPABASE_URL, SUPABASE_SECRET_KEY (선택: TESLA_AUDIENCE, TELEGRAM_BOT_TOKEN·TELEGRAM_CHAT_ID)
  * TESLA_CLIENT_ID 가 없으면(개발자 앱 등록 전) 아무것도 안 하고 끝난다.
  */
 const CLIENT_ID = process.env.TESLA_CLIENT_ID;
@@ -74,11 +76,58 @@ async function api(link, path) {
 
 const round1 = (x) => (x == null ? null : Math.round(x * 10) / 10);
 
+/** 텔레그램 봇이 설정돼 있으면 보내고 true. 없거나 실패하면 false. */
+async function telegram(text) {
+  const token = process.env.TELEGRAM_BOT_TOKEN;
+  const chat = process.env.TELEGRAM_CHAT_ID;
+  if (!token || !chat) return false;
+  const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ chat_id: chat, text }),
+    signal: AbortSignal.timeout(20_000),
+  });
+  return res.ok;
+}
+
+/**
+ * 인도 대기 중 주문에 VIN 이 배정됐는지 본다 (차를 깨우지 않는 계정 API).
+ * 처음 보이면 텔레그램으로 한 번 알리고 order_vin_notified_at 을 찍는다 — 보내기에 실패하면 안 찍어서 다음 회차에 다시 보낸다.
+ * 알림 받을 곳은 서버 env 의 TELEGRAM_CHAT_ID 하나 (지금은 혼자 쓰는 앱). 다른 사용자를 받기 전에 사용자별 채널로 바꿔야 한다.
+ * 실패해도 차 동기화는 계속 — 결과만 짧게 돌려준다.
+ */
+async function checkOrderVin(link) {
+  if (link.order_vin_notified_at) return '';
+  try {
+    const orders = (await api(link, '/api/1/users/orders')) ?? [];
+    const order = orders.find((o) => o.vin) ?? orders[0];
+    if (!order) return 'order 없음';
+    const vin = order.vin ?? null;
+    const patch = { order_vin: vin, order_status: order.orderStatus ?? null };
+    let note = vin ? `order vin ${vin.slice(-6)}` : `order ${order.orderStatus ?? '?'} · vin 아직`;
+    if (vin) {
+      const sent = await telegram(
+        `🚗 T로드: 차대번호(VIN)가 나왔어요\n${vin}\n\n` +
+          `주문 ${order.referenceNumber ?? ''} · 상태 ${order.orderStatus ?? '-'}\n` +
+          `앱 '지금 할 일'에 붙여넣으면 생산 공장·연식을 알려드려요. 이제 인도 예약 안내가 가까워요.`,
+      ).catch(() => false);
+      if (sent) patch.order_vin_notified_at = new Date().toISOString();
+      note += sent ? ' · 알림 보냄' : ' · 알림 못 보냄(다음에 다시)';
+    }
+    await sb(`tesla_links?user_id=eq.${link.user_id}`, { method: 'PATCH', body: JSON.stringify(patch) });
+    return note;
+  } catch (e) {
+    return `order 확인 실패: ${e.message}`;
+  }
+}
+
 async function syncOne(link) {
   link = await refreshIfNeeded(link);
+  // 인도 전엔 차 목록이 비어 있어 아래에서 'no vehicle' 로 끝나므로, 주문 확인을 먼저 한다.
+  const orderNote = await checkOrderVin(link);
   const vehicles = (await api(link, '/api/1/vehicles')) ?? [];
   const v = vehicles.find((x) => x.vin === link.vin) ?? vehicles[0];
-  if (!v) return 'no vehicle';
+  if (!v) return ['no vehicle', orderNote].filter(Boolean).join(' · ');
 
   // 슈퍼차저 기록 (차를 깨우지 않는 계정 단위 API).
   const history = (await api(link, `/api/1/dx/charging/history?vin=${v.vin}&pageSize=50`)) ?? {};
@@ -100,7 +149,7 @@ async function syncOne(link) {
     });
   }
 
-  let note = `sc ${sessions.length}`;
+  let note = [orderNote, `sc ${sessions.length}`].filter(Boolean).join(' · ');
   if (v.state === 'online') {
     const data = await api(link, `/api/1/vehicles/${v.vin}/vehicle_data?endpoints=charge_state%3Bvehicle_state`);
     if (data) {
